@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-label="Live Engineering Telemetry for n3ur0m4ncr">
+  <defs>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="100%" stop-color="#0D1424" />
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="32" y="66" width="626" height="14" rx="7" ry="7" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Outer Card -->
+  <rect x="0.75" y="0.75" width="1198.5" height="222.5" rx="14" fill="url(#tBg)" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Left Section: Language Distribution -->
+  <text x="32" y="38" class="mono" font-size="12" font-weight="600" fill="#38BDF8" letter-spacing="1.4">PUBLIC CODEBASE TELEMETRY</text>
+  <text x="658" y="38" text-anchor="end" class="mono" font-size="11" fill="#64748B">VERIFIED VIA GITHUB API</text>
+
+  <!-- Stacked Language Bar -->
+  <rect x="32" y="66" width="626" height="14" rx="7" fill="#1E293B" />
+  <g clip-path="url(#barClip)">
+      <rect x="32.00" y="66" width="412.33" height="14" fill="#7F52FF" />
+      <rect x="444.33" y="66" width="73.58" height="14" fill="#F7DF1E" />
+      <rect x="517.91" y="66" width="68.25" height="14" fill="#38BDF8" />
+      <rect x="586.16" y="66" width="41.89" height="14" fill="#34D399" />
+      <rect x="628.05" y="66" width="29.95" height="14" fill="#F472B6" />
+  </g>
+
+  <!-- Legend Grid -->
+    <circle cx="38" cy="108" r="5" fill="#7F52FF" />
+    <text x="51" y="112" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">Kotlin</text>
+    <text x="51" y="129" class="mono" font-size="11.5" fill="#94A3B8">65.9%  ·  547.0 KB</text>
+    <circle cx="250" cy="108" r="5" fill="#F7DF1E" />
+    <text x="263" y="112" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">JavaScript</text>
+    <text x="263" y="129" class="mono" font-size="11.5" fill="#94A3B8">11.8%  ·  97.6 KB</text>
+    <circle cx="462" cy="108" r="5" fill="#38BDF8" />
+    <text x="475" y="112" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">PowerShell</text>
+    <text x="475" y="129" class="mono" font-size="11.5" fill="#94A3B8">10.9%  ·  90.5 KB</text>
+    <circle cx="38" cy="146" r="5" fill="#34D399" />
+    <text x="51" y="150" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">Python</text>
+    <text x="51" y="167" class="mono" font-size="11.5" fill="#94A3B8">6.7%  ·  55.6 KB</text>
+    <circle cx="250" cy="146" r="5" fill="#F472B6" />
+    <text x="263" y="150" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">Web / Shell</text>
+    <text x="263" y="167" class="mono" font-size="11.5" fill="#94A3B8">4.8%  ·  39.7 KB</text>
+
+  <!-- Vertical Divider -->
+  <line x1="696" y1="24" x2="696" y2="200" stroke="#1E293B" stroke-width="1.2" />
+
+  <!-- Right Section: 2x2 Engineering Snapshot Tiles -->
+  <text x="728" y="38" class="mono" font-size="12" font-weight="600" fill="#A5B4FC" letter-spacing="1.4">ENGINEERING SNAPSHOT</text>
+  <text x="1168" y="38" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">SYNC: 2026-12-03 UTC</text>
+
+  <!-- Tile 1: Public Repos -->
+  <rect x="728" y="56" width="210" height="66" rx="10" fill="#0B1221" stroke="#1E293B" stroke-width="1" />
+  <text x="746" y="88" class="sans" font-size="24" font-weight="800" fill="#38BDF8">6</text>
+  <text x="746" y="109" class="mono" font-size="11" fill="#94A3B8">Flagship Public Repos</text>
+
+  <!-- Tile 2: Shipped Releases -->
+  <rect x="954" y="56" width="214" height="66" rx="10" fill="#0B1221" stroke="#1E293B" stroke-width="1" />
+  <text x="972" y="88" class="sans" font-size="24" font-weight="800" fill="#A5B4FC">8</text>
+  <text x="972" y="109" class="mono" font-size="11" fill="#94A3B8">Shipped Releases</text>
+
+  <!-- Tile 3: Public Source -->
+  <rect x="728" y="134" width="210" height="66" rx="10" fill="#0B1221" stroke="#1E293B" stroke-width="1" />
+  <text x="746" y="166" class="sans" font-size="24" font-weight="800" fill="#34D399">830 KB</text>
+  <text x="746" y="187" class="mono" font-size="11" fill="#94A3B8">Public Source Code</text>
+
+  <!-- Tile 4: Open Source Hygiene -->
+  <rect x="954" y="134" width="214" height="66" rx="10" fill="#0B1221" stroke="#1E293B" stroke-width="1" />
+  <text x="972" y="166" class="sans" font-size="24" font-weight="800" fill="#FBBF24">100%</text>
+  <text x="972" y="187" class="mono" font-size="11" fill="#94A3B8">OSS Licensed (MIT)</text>
+</svg>
