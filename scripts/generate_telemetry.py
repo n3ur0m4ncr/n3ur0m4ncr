@@ -167,14 +167,14 @@ def build_svg(m: dict) -> str:
   <!-- Vertical Divider -->
   <line x1="696" y1="24" x2="696" y2="200" stroke="#1E293B" stroke-width="1.2" />
 
-  <!-- Right Section: 2x2 Engineering Snapshot Tiles -->
-  <text x="728" y="38" class="mono" font-size="12" font-weight="600" fill="#A5B4FC" letter-spacing="1.4">ENGINEERING SNAPSHOT</text>
+  <!-- Right Section: 2x2 Profile Snapshot Tiles -->
+  <text x="728" y="38" class="mono" font-size="12" font-weight="600" fill="#A5B4FC" letter-spacing="1.4">PROFILE SNAPSHOT</text>
   <text x="1168" y="38" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">SYNC: {m["updated_utc"]}</text>
 
   <!-- Tile 1: Public Repos -->
   <rect x="728" y="56" width="210" height="66" rx="10" fill="#0B1221" stroke="#1E293B" stroke-width="1" />
   <text x="746" y="88" class="sans" font-size="24" font-weight="800" fill="#38BDF8">{m["repo_count"]}</text>
-  <text x="746" y="109" class="mono" font-size="11" fill="#94A3B8">Flagship Public Repos</text>
+  <text x="746" y="109" class="mono" font-size="11" fill="#94A3B8">Public Projects</text>
 
   <!-- Tile 2: Shipped Releases -->
   <rect x="954" y="56" width="214" height="66" rx="10" fill="#0B1221" stroke="#1E293B" stroke-width="1" />
