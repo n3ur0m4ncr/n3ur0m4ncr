@@ -27,6 +27,14 @@ Programador independente e entusiasta de **Segurança da Informação** desenvol
 
 ---
 
+### Radar Global & Privacidade
+
+<div align="center">
+  <img src="assets/earth-radar.svg" alt="Planeta Terra girando em estilo Tech Dark e Radar de Privacidade Zero-Tracking" width="100%" />
+</div>
+
+---
+
 ### Projetos em Destaque
 
 | Projeto | Stack | Status | Destaques |

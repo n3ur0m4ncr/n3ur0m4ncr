@@ -29,6 +29,14 @@ Independent programmer & **Information Security** enthusiast coding as a passion
 
 ---
 
+### Global Privacy Radar
+
+<div align="center">
+  <img src="assets/earth-radar.svg" alt="Dark spinning Planet Earth and InfoSec Zero-Tracking Privacy Radar" width="100%" />
+</div>
+
+---
+
 ### Featured Projects
 
 | Project | Stack | Status | Highlights |
