@@ -18,9 +18,9 @@
 
 ### Sobre & Foco
 
-Programador independente e entusiasta de **Segurança da Informação** desenvolvendo por hobby — criando **ferramentas open-source leves e práticas** que facilitam o uso diário no **Android, Fire TV, PC e navegador**.
+Programador independente e entusiasta de **Segurança da Informação** desenvolvendo por hobby — criando **ferramentas open-source leves e práticas** que facilitam o uso diário no **Android, Fire TV e PC**.
 
-- **Segurança da Informação & Privacidade** — Estudos e experimentos em segurança, análise e instrumentação em runtime (`Frida` / `IL2CPP`), bloqueio multicamada de anúncios/rastreadores em WebView (`~200 mil` domínios em `~1,5 MB` de RAM) e escudos locais sem telemetria.
+- **Segurança da Informação & Privacidade** — Estudos e experimentos em segurança, análise e instrumentação em runtime (`Frida` / `IL2CPP`), bloqueio multicamada de anúncios/rastreadores em WebView (`~200 mil` domínios em `~1,5 MB` de RAM) e utilitários locais sem telemetria.
 - **Programas para o Dia a Dia** — Utilitários criados para resolver problemas reais do cotidiano de forma direta, rápida e limpa — sem *bloat*, anúncios ou processos desnecessários.
 - **Android, Fire TV & Dispositivos** — Apps nativos em Kotlin feitos sob medida para Fire TV Stick 4K, Android TV e centrais multimídia (Allwinner T3L) com APKs minúsculos (`~2,4 MB`), espelhamento H.264 de baixa latência e controle via Touchback.
 - **PC, Otimização & Automação** — Tuning de performance no Windows via PowerShell, setups de captura/frame generation em baixa latência, scripts ADB reversíveis e utilitários desktop.
@@ -44,7 +44,6 @@ Programador independente e entusiasta de **Segurança da Informação** desenvol
 | [**`vice-os-firetv`**](https://github.com/n3ur0m4ncr/vice-os-firetv) | `Kotlin` · `Compose` | [![Release](https://img.shields.io/github/v/release/n3ur0m4ncr/vice-os-firetv?color=F472B6&style=flat-square&labelColor=0D1424)](https://github.com/n3ur0m4ncr/vice-os-firetv/releases) [![CI](https://img.shields.io/github/actions/workflow/status/n3ur0m4ncr/vice-os-firetv/android-build.yml?label=CI&style=flat-square&labelColor=0D1424)](https://github.com/n3ur0m4ncr/vice-os-firetv/actions) | Otimizador de rede Wi-Fi e RAM para Fire TV Stick 4K com painel synthwave em Jetpack Compose, `BoostService` em segundo plano (`WifiLock`/`WakeLock`), proteção de App VIP e scripts ADB reversíveis. |
 | [**`ps5-lossless-scaling-low-latency`**](https://github.com/n3ur0m4ncr/ps5-lossless-scaling-low-latency) | `PowerShell` · `Windows` | [![Toolkit](https://img.shields.io/badge/Toolkit-LSFG%203.1-38BDF8?style=flat-square&labelColor=0D1424)](https://github.com/n3ur0m4ncr/ps5-lossless-scaling-low-latency) | Auditoria de latência no PC e automação PowerShell eliminando filas de DWM, suspensão USB e downclock de P-state NVIDIA para geração de quadros (`30 → 60 FPS`) no PS5 via placa de captura. |
 | [**`PixeliaLivre`**](https://github.com/n3ur0m4ncr/PixeliaLivre) | `Python` · `Frida` · `JS` | [![Release](https://img.shields.io/github/v/release/n3ur0m4ncr/PixeliaLivre?color=34D399&style=flat-square&labelColor=0D1424)](https://github.com/n3ur0m4ncr/PixeliaLivre/releases) | Utilitário desktop em 13 idiomas com instrumentação de runtime Unity IL2CPP via Frida (`To Pixelia`), com documentação bilíngue, diagramas de arquitetura e relatório de validação com hashes. |
-| [**`gta6-spoiler-filter`**](https://github.com/n3ur0m4ncr/gta6-spoiler-filter) | `JavaScript` · `MV3` | [![Tests](https://img.shields.io/github/actions/workflow/status/n3ur0m4ncr/gta6-spoiler-filter/test.yml?label=Testes&style=flat-square&labelColor=0D1424)](https://github.com/n3ur0m4ncr/gta6-spoiler-filter/actions) | Escudo anti-spoilers 100% local em Manifest V3 rodando desde `document_start` + lista nativa assinável para o Brave Shields com proteção de vídeo/áudio e suíte de testes automatizados. |
 
 ---
 
@@ -69,7 +68,6 @@ Programador independente e entusiasta de **Segurança da Informação** desenvol
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
 ![H.264 MediaCodec](https://img.shields.io/badge/H.264%20%2F%20MediaCodec-0EA5E9?style=flat-square&logo=ffmpeg&logoColor=white)
 ![Frida IL2CPP](https://img.shields.io/badge/Frida%20%2F%20IL2CPP-EF4444?style=flat-square&logo=unity&logoColor=white)
-![Manifest V3](https://img.shields.io/badge/Chromium%20MV3-FB542B?style=flat-square&logo=brave&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 </div>

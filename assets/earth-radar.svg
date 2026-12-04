@@ -305,8 +305,8 @@
 
     <!-- Node 4 -->
     <circle cx="790" cy="207" r="4" fill="#F472B6" />
-    <text x="804" y="211" class="mono" font-size="11" font-weight="700" fill="#F472B6">WEB</text>
-    <text x="842" y="211" class="mono" font-size="11.5" fill="#E2E8F0">Brave Shields · Manifest V3 Tools</text>
+    <text x="804" y="211" class="mono" font-size="11" font-weight="700" fill="#F472B6">NET</text>
+    <text x="842" y="211" class="mono" font-size="11.5" fill="#E2E8F0">Low-Latency · Shields · Tuning</text>
 
     <!-- Bottom Metadata Strip -->
     <line x1="784" y1="226" x2="1150" y2="226" stroke="#1E293B" stroke-width="1" />
